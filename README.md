@@ -4,6 +4,7 @@ A **Cylinder Collision** component that works like Unreal's Box, Sphere and Caps
 
 - Add it from **Add Component** in any Blueprint, or use `UCylinderComponent` in C++.
 - Same collision presets, overlap and hit events, traces, sweeps, physics and wireframe as the built-in shapes.
+- Has its own icon in the Components list and the Add Component menu, in the style of the built-in shapes.
 - Two settings: **Cylinder Radius** and **Cylinder Half Height**. Both can be changed at runtime.
 - Nothing is cooked, so it can also be created and resized in a packaged game.
 

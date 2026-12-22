@@ -15,6 +15,11 @@
 			"Name": "CylinderCollision",
 			"Type": "Runtime",
 			"LoadingPhase": "PreDefault"
+		},
+		{
+			"Name": "CylinderCollisionEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
 		}
 	]
 }
