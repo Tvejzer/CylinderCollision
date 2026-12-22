@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Cylinder Collision",
+	"Description": "Adds a Cylinder Collision component that works like Box, Sphere and Capsule Collision.",
+	"Category": "Physics",
+	"CreatedBy": "Tvejzer",
+	"CreatedByURL": "https://github.com/Tvejzer",
+	"DocsURL": "https://github.com/Tvejzer/CylinderCollision",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"Modules": [
+		{
+			"Name": "CylinderCollision",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault"
+		}
+	]
+}
