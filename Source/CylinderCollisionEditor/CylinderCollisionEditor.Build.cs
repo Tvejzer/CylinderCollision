@@ -8,6 +8,6 @@ public class CylinderCollisionEditor : ModuleRules
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 
-		PrivateDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Projects", "SlateCore" });
+		PrivateDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "CylinderCollision", "Engine", "PlacementMode", "Projects", "Slate", "SlateCore", "UnrealEd" });
 	}
 }

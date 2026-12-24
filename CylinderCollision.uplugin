@@ -3,7 +3,7 @@
 	"Version": 1,
 	"VersionName": "1.0",
 	"FriendlyName": "Cylinder Collision",
-	"Description": "Adds a Cylinder Collision component that works like Box, Sphere and Capsule Collision.",
+	"Description": "Adds a Cylinder Collision component and a Trigger Cylinder actor that work like Unreal's box, sphere and capsule versions.",
 	"Category": "Physics",
 	"CreatedBy": "Tvejzer",
 	"CreatedByURL": "https://github.com/Tvejzer",
@@ -19,7 +19,7 @@
 		{
 			"Name": "CylinderCollisionEditor",
 			"Type": "Editor",
-			"LoadingPhase": "Default"
+			"LoadingPhase": "PostEngineInit"
 		}
 	]
 }
