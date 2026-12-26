@@ -16,7 +16,7 @@ Drag it into the level from **Place Actors > Basic**, next to Trigger Box and Tr
 
 ### Ready-made version (Unreal 5.9, Windows)
 
-Download `CylinderCollision-1.0-UE5.9-Win64.zip` from [Releases](https://github.com/Tvejzer/CylinderCollision/releases) and unpack it into one of these places:
+If [Releases](https://github.com/Tvejzer/CylinderCollision/releases) has `CylinderCollision-1.0-UE5.9-Win64.zip`, download it and unpack it into one of these places. Otherwise make the same thing with the `BuildPlugin` command below.
 
 - **All your 5.9 projects:** `UE_5.9/Engine/Plugins/Marketplace/CylinderCollision`. Then switch it on in each project that needs it, under **Edit > Plugins**.
 - **One project:** `YourProject/Plugins/CylinderCollision`. It is on by default there.
