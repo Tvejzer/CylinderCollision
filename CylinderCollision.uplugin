@@ -8,7 +8,6 @@
 	"CreatedBy": "Tvejzer",
 	"CreatedByURL": "https://github.com/Tvejzer",
 	"DocsURL": "https://github.com/Tvejzer/CylinderCollision",
-	"EnabledByDefault": true,
 	"CanContainContent": false,
 	"Modules": [
 		{

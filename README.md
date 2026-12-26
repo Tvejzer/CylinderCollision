@@ -14,11 +14,26 @@ Drag it into the level from **Place Actors > Basic**, next to Trigger Box and Tr
 
 ## Install
 
+### Ready-made version (Unreal 5.9, Windows)
+
+Download `CylinderCollision-1.0-UE5.9-Win64.zip` from [Releases](https://github.com/Tvejzer/CylinderCollision/releases) and unpack it into one of these places:
+
+- **All your 5.9 projects:** `UE_5.9/Engine/Plugins/Marketplace/CylinderCollision`. Then switch it on in each project that needs it, under **Edit > Plugins**.
+- **One project:** `YourProject/Plugins/CylinderCollision`. It is on by default there.
+
+It includes the compiled files for the editor and for Development and Shipping games, so the plugin itself does not need compiling and Blueprint-only projects can use it.
+
+### From source (other versions and platforms)
+
 1. Download this repository as a ZIP into `YourProject/Plugins/CylinderCollision`, or add it as a submodule:
    `git submodule add https://github.com/Tvejzer/CylinderCollision Plugins/CylinderCollision`
 2. Restart the editor and let it build the plugin.
 
 Building needs a C++ compiler (Visual Studio on Windows, Epic's Linux toolchain on Linux). A Blueprint-only project also needs one C++ class so that Unreal compiles its plugins.
+
+Do not copy the source version, or one that was only built for the editor, into the engine folder. Unreal does not compile plugins there, and game builds stop with "Missing precompiled manifest for 'CylinderCollision'". To make a full version for another engine, run:
+
+`Engine/Build/BatchFiles/RunUAT.bat BuildPlugin -Plugin=<path>/CylinderCollision.uplugin -Package=<output folder> -TargetPlatforms=Win64`
 
 ## Use from C++
 
